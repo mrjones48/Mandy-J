@@ -53,10 +53,13 @@ Tennessee Tech · Aug 2023 to Dec 2024
 **Process and tools:** SAFe Agile, Polarion, Agile PLM, Git
 **Certifications:** Adtran TA5000, Adtran SDX 6000
 
-## Featured project
+## Featured Projects
 
 **[Simon Game on an STM32](https://github.com/mrjones48/Simon-Game)**
 A Simon memory game on a microcontroller, built with a partner for ECE 3130. The LCD walks you through the instructions, the LEDs flash the sequence, and a buzzer plays a different pitch for each LED. It has three difficulty levels, and it's written in C at the register level.
+
+**[CVRP: Nearest Neighbor vs. Clarke-Wright vs. Harmony Search](https://github.com/mrjones48/CVRP_NN_vs_ClarkeWright_vs_HarmonySearch)**
+A comparison of three algorithms for the Capacitated Vehicle Routing Problem, which looks for the shortest delivery routes when each vehicle can only carry so much. We implemented Nearest Neighbor as the baseline, Clarke-Wright Savings, and Harmony Search in Python, then ran them on four CVRPLIB benchmark instances. We compared them on how close each got to the best-known solution, how long they took to run, and whether the routes they produced were feasible. Built with a team of four for Design of Algorithms.
 
 ## Connect
 
