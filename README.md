@@ -61,7 +61,7 @@ Tennessee Tech · Aug 2023 to Dec 2024
 A Simon memory game built in C using an STM32 Nucleo-L476RG on an EDUBase V2 trainer board. The LCD walks you through the instructions, the LEDs flash the sequence, and a buzzer plays a different pitch for each LED. The game has three difficulty levels, with longer sequences and faster playback at each level.
 
 **[CVRP: Nearest Neighbor vs. Clarke-Wright vs. Harmony Search](https://github.com/mrjones48/CVRP_NN_vs_ClarkeWright_vs_HarmonySearch)**
-A comparison of three algorithms for the Capacitated Vehicle Routing Problem, which looks for the shortest delivery routes when each vehicle can only carry so much. We implemented Nearest Neighbor as the baseline, Clarke-Wright Savings, and Harmony Search in Python, then ran them on four CVRPLIB benchmark instances. We compared them on how close each got to the best-known solution, how long they took to run, and whether the routes they produced were feasible. Built with a team of four for Design of Algorithms.
+A comparison of three algorithms for the Capacitated Vehicle Routing Problem, which looks for the shortest delivery routes when each vehicle can only carry so much. We implemented Nearest Neighbor as the baseline, Clarke-Wright Savings, and Harmony Search in Python, then ran them on four CVRPLIB benchmark instances. We compared them on how close each got to the best-known solution, how long they took to run, and whether the routes they produced were feasible.
 
 ## Connect
 
